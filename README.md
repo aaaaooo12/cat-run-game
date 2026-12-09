@@ -14,3 +14,6 @@ Q：退出游戏
 
 ## 运行方式
 提前安装 pygame 库，将所有文件放在同一个文件夹下，运行源代码.py 即可启动游戏。
+pygame库安装：打开cmd，输入
+pip install pygame==2.6.1 -i https://pypi.tuna.tsinghua.edu.cn/simple
+
